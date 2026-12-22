@@ -1,0 +1,447 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="大正日间保健中心 La Puente Adult Day Health Care">
+
+    <title>大正日间保健中心 | La Puente Adult Day Health Care</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 01. 顶部信息栏 -->
+    <div class="top-bar">
+        <span>La Puente, California</span>
+
+        <div class="language-switch">
+            <button type="button" id="chinese-button">中文</button>
+            <span>|</span>
+            <button type="button" id="english-button">English</button>
+        </div>
+    </div>
+
+
+    <!-- 02. Logo 和导航栏 -->
+    <header class="header">
+
+        <a href="#home" class="logo">
+            <img src="images/logo.png"
+                 alt="大正日间保健中心">
+        </a>
+
+        <button type="button"
+                class="menu-toggle"
+                aria-label="打开导航菜单"
+                aria-controls="navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation" id="navigation">
+            <a href="#home" data-en="Home">首页</a>
+            <a href="#about" data-en="About Us">关于我们</a>
+            <a href="#services" data-en="Services">服务项目</a>
+            <a href="#activities" data-en="Activities">中心活动</a>
+            <a href="#enrollment" data-en="Enrollment">入会指南</a>
+            <a href="#contact" data-en="Contact Us">联系我们</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- 03. 首页宣传区域 -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    LA PUENTE ADULT DAY HEALTH CARE
+                </p>
+
+                <h1 data-en="Compassionate Care, Meaningful Connections">
+                    用心关爱，温暖相伴
+                </h1>
+
+                <p data-en="Providing compassionate adult day health care in a welcoming environment.">
+                    为长者提供专业、贴心的日间保健服务，
+                    让每一天充满温暖与欢笑。
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#services"
+                       class="btn btn-primary"
+                       data-en="Our Services">
+                        了解我们的服务
+                    </a>
+
+                    <a href="#contact"
+                       class="btn btn-secondary"
+                       data-en="Contact Us">
+                        联系我们
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 04. 关于我们 -->
+        <section class="section" id="about">
+
+            <div class="section-heading">
+                <p class="eyebrow">ABOUT US</p>
+                <h2 data-en="About Our Center">关于大正</h2>
+            </div>
+
+            <div class="about-container">
+
+                <img src="images/IMG_9371.jpg"
+                     alt="大正日间保健中心环境"
+                     class="about-image"
+                     loading="lazy">
+
+                <div class="about-text">
+
+                    <h3 data-en="A Place for Care and Community">
+                        一个充满关爱的大家庭
+                    </h3>
+
+                    <p data-en="La Puente Adult Day Health Care is dedicated to supporting the health and well-being of older adults.">
+                        大正日间保健中心致力于为长者提供
+                        温馨的环境和专业的日间保健服务。
+                    </p>
+
+                    <p data-en="We strive to create a welcoming community where participants can enjoy meaningful activities and social connections.">
+                        我们希望每一位长者都能够在这里
+                        享受丰富的活动、温暖的陪伴和充实的生活。
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 05. 服务项目 -->
+        <section class="section services-section" id="services">
+
+            <div class="section-heading">
+                <p class="eyebrow">OUR SERVICES</p>
+                <h2 data-en="Our Services">我们的服务</h2>
+            </div>
+
+            <div class="services-grid">
+
+                <article class="service-card">
+                    <img src="images/505.jpg"
+                         alt="护理服务" loading="lazy">
+                    <h3 data-en="Nursing Care">专业护理</h3>
+                    <p data-en="Professional nursing and health support.">
+                        提供专业护理及健康支持。
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <img src="images/432.JPG"
+                         alt="康复服务" loading="lazy">
+                    <h3 data-en="Rehabilitation">康复服务</h3>
+                    <p data-en="Supporting mobility and physical well-being.">
+                        帮助长者维持身体活动能力。
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <img src="images/IMG_9373.JPG"
+                         alt="营养餐食" loading="lazy">
+                    <h3 data-en="Nutritious Meals">营养餐食</h3>
+                    <p data-en="Nutritious meals for our participants.">
+                        为长者提供营养餐食。
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <img src="images/446.jpg"
+                         alt="交通接送" loading="lazy">
+                    <h3 data-en="Transportation">交通接送</h3>
+                    <p data-en="Transportation support for eligible participants.">
+                        为会员提供交通接送服务。
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <img src="images/436.jpg"
+                         alt="社工服务" loading="lazy">
+                    <h3 data-en="Social Services">社工服务</h3>
+                    <p data-en="Social support and community resources.">
+                        提供社会服务及社区资源支持。
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <img src="images/IMG_6542.JPG"
+                         alt="日常活动" loading="lazy">
+                    <h3 data-en="Daily Activities">文娱活动</h3>
+                    <p data-en="Engaging activities and social opportunities.">
+                        提供丰富的日常活动及社交机会。
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 06. 中心活动 -->
+        <section class="section" id="activities">
+
+            <div class="section-heading">
+                <p class="eyebrow">LIFE AT OUR CENTER</p>
+                <h2 data-en="Life at Our Center">
+                    精彩的中心生活
+                </h2>
+            </div>
+
+            <div class="gallery">
+
+                <img src="images/IMG_5991.jpg"
+                     alt="中心日常活动" loading="lazy">
+
+                <img src="images/IMG_9370.jpg"
+                     alt="中心内部环境" loading="lazy">
+
+                <img src="images/IMG_9372.JPG"
+                     alt="中心餐食" loading="lazy">
+
+            </div>
+
+        </section>
+
+
+        <!-- 07. 入会指南 -->
+        <section class="section enrollment-section" id="enrollment">
+
+            <div class="section-heading">
+                <p class="eyebrow">ENROLLMENT</p>
+                <h2 data-en="How to Join Us">如何加入我们</h2>
+            </div>
+
+            <div class="steps">
+
+                <div class="step">
+                    <span class="step-number">01</span>
+                    <h3 data-en="Contact Us">联系我们</h3>
+                    <p data-en="Contact our center for more information.">
+                        联系中心了解相关服务。
+                    </p>
+                </div>
+
+                <div class="step">
+                    <span class="step-number">02</span>
+                    <h3 data-en="Eligibility Review">资格咨询</h3>
+                    <p data-en="Learn about eligibility and required documents.">
+                        了解申请资格及所需材料。
+                    </p>
+                </div>
+
+                <div class="step">
+                    <span class="step-number">03</span>
+                    <h3 data-en="Application">提交申请</h3>
+                    <p data-en="Complete the required application process.">
+                        按照相关要求完成申请流程。
+                    </p>
+                </div>
+
+                <div class="step">
+                    <span class="step-number">04</span>
+                    <h3 data-en="Start Services">开始服务</h3>
+                    <p data-en="Begin services after required approvals.">
+                        获得相关批准后开始接受服务。
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 08. 联系我们 -->
+        <section class="section" id="contact">
+
+            <div class="section-heading">
+                <p class="eyebrow">CONTACT US</p>
+                <h2 data-en="Contact Us">联系我们</h2>
+            </div>
+
+            <div class="contact-container">
+
+                
+            <div class="contact-info">
+
+                <h3>La Puente Adult Day Health Care</h3>
+
+                <!-- 地址 -->
+                <div class="contact-item">
+
+                    <h4 data-en="Address">中心地址</h4>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=17331+E+Valley+Blvd+La+Puente+CA+91744"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        17331 E Valley Blvd<br>
+                        La Puente, CA 91744
+
+                    </a>
+
+                </div>
+
+                <!-- 电话 -->
+                <div class="contact-item">
+
+                    <h4 data-en="Phone">联系电话</h4>
+
+                    <a href="tel:+16265811113">
+                        (626) 581-1113
+                    </a>
+
+                </div>
+
+                <!-- 营业时间 -->
+                <div class="contact-item">
+
+                    <h4 data-en="Business Hours">营业时间</h4>
+
+                    <div class="hours-row">
+
+                        <span data-en="Monday – Friday">
+                            周一至周五
+                        </span>
+
+                        <span>8:00 AM – 4:00 PM</span>
+
+                    </div>
+
+                    <div class="hours-row">
+
+                        <span data-en="Saturday – Sunday">
+                            周六至周日
+                        </span>
+
+                        <span class="closed" data-en="Closed">
+                            休息
+                        </span>
+
+                    </div>
+
+                </div>
+
+    <!-- 邮箱 -->
+    <!-- 邮箱 -->
+<div class="contact-item">
+
+    <h4 data-en="Email">电子邮箱</h4>
+
+    <span data-en="Email to be confirmed">
+        lapuenteadhc@gmail.com
+    </span>
+
+</div>
+
+</div>
+
+
+<!-- 右侧区域 -->
+<div class="contact-right">
+
+    <!-- Google Maps -->
+    <div class="map-container">
+        <iframe
+            src="https://maps.google.com/maps?q=17331+E+Valley+Blvd,+La+Puente,+CA+91744&t=m&z=16&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen
+            loading="lazy"
+            title="La Puente Adult Day Health Care Center">
+        </iframe>
+    </div>
+
+    <!-- 小红书 -->
+    <div class="social-card">
+
+        <div class="social-header">
+
+            <div class="rednote-logo">
+                小红书
+            </div>
+
+            <div>
+                <h4 data-en="Follow Us">关注我们</h4>
+
+                <p data-en="Discover our daily activities.">
+                    了解中心日常及精彩活动
+                </p>
+            </div>
+
+        </div>
+
+        <a href="https://r.rednote.com/m/62VghhTIFFI"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="rednote-button"
+           data-en="Visit Our RedNote">
+            访问小红书 ↗
+        </a>
+
+    </div>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+    </main>
+
+
+    <!-- 09. 网页底部 -->
+    <footer class="footer">
+
+        <h3 data-en="La Puente Adult Day Health Care">
+            大正日间保健中心
+        </h3>
+
+        <p>La Puente Adult Day Health Care</p>
+
+        <hr>
+
+        <p>
+            &copy; 2026 La Puente Adult Day Health Care.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- 连接 JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

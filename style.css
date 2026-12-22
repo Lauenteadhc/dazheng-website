@@ -1,0 +1,688 @@
+
+/* =========================
+   01. 全局颜色设置
+========================= */
+
+:root {
+    --primary: #A52B25;
+    --primary-dark: #7D201C;
+    --accent: #D87938;
+    --navy: #19376D;
+    --cream: #FFF8F0;
+    --white: #FFFFFF;
+    --text: #392B26;
+    --muted: #6B625D;
+}
+
+
+/* =========================
+   02. 全局样式
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: Arial, "PingFang SC",
+                 "Microsoft YaHei", sans-serif;
+    color: var(--text);
+    background: var(--white);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--navy);
+    outline-offset: 4px;
+}
+
+
+/* =========================
+   03. 顶部信息栏
+========================= */
+
+.top-bar {
+    background: var(--primary);
+    color: var(--white);
+    padding: 8px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.language-switch button {
+    background: none;
+    border: none;
+    color: var(--white);
+    padding: 4px 8px;
+    font-size: 14px;
+}
+
+
+/* =========================
+   04. Logo 和导航栏
+========================= */
+
+.header {
+    background: var(--white);
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.logo img {
+    width: 340px;
+    height: auto;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.navigation a {
+    font-size: 16px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color 0.2s;
+}
+
+.navigation a:hover {
+    color: var(--primary);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--primary);
+    font-size: 30px;
+}
+
+
+/* =========================
+   05. 首页宣传区域
+========================= */
+
+.hero {
+    min-height: 580px;
+
+    background-color: var(--primary-dark);
+
+    background-image:
+        linear-gradient(
+            rgba(40, 20, 15, 0.55),
+            rgba(40, 20, 15, 0.55)
+        ),
+        url("images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 6%;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-subtitle {
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.hero-content > p {
+    margin-bottom: 24px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+}
+
+.btn-secondary {
+    background: var(--accent);
+    color: #24140A;
+}
+
+.btn-secondary:hover {
+    background: #E79B65;
+}
+
+
+/* =========================
+   06. 通用板块
+========================= */
+
+.section {
+    padding: 80px 6%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    color: var(--primary);
+}
+
+
+/* =========================
+   07. 关于我们
+========================= */
+
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 12px;
+    background: var(--cream);
+}
+
+.about-text h3 {
+    color: var(--primary);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 18px;
+    color: var(--muted);
+}
+
+
+/* =========================
+   08. 服务项目
+========================= */
+
+.services-section {
+    background: var(--cream);
+}
+
+.services-grid {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.service-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 12px 12px 0 0;
+    background: #F2E6DA;
+}
+
+.service-card h3 {
+    color: var(--primary);
+    font-size: 23px;
+    padding: 20px 22px 8px;
+}
+
+.service-card p {
+    color: var(--muted);
+    padding: 0 22px 24px;
+}
+
+
+/* =========================
+   09. 活动照片
+========================= */
+
+.gallery {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: var(--cream);
+}
+
+
+/* =========================
+   10. 入会指南
+========================= */
+
+.enrollment-section {
+    background: var(--cream);
+}
+
+.steps {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.step {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.step-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+
+    background: var(--primary);
+    color: var(--white);
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.step h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+
+/* =========================
+   11. 联系我们
+========================= */
+
+.contact-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info h3 {
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+.map-container {
+    min-height: 320px;
+    background: var(--cream);
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+/* =========================
+   12. 网页底部
+========================= */
+
+.footer {
+    background: var(--primary-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 45px 6%;
+}
+
+.footer h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.footer hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    margin: 25px 0;
+}
+
+.footer p {
+    font-size: 15px;
+}
+
+
+/* =========================
+   13. 平板适配
+========================= */
+
+@media (max-width: 1100px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        padding: 25px;
+        flex-direction: column;
+        align-items: stretch;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =========================
+   14. 手机适配
+========================= */
+
+@media (max-width: 600px) {
+
+    .logo img {
+        width: 240px;
+    }
+
+    .header {
+        padding: 14px 5%;
+    }
+
+    .top-bar {
+        padding: 8px 5%;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 5%;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .about-container,
+    .services-grid,
+    .gallery,
+    .steps,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-container {
+        gap: 25px;
+    }
+
+    .gallery img {
+        height: 240px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+/* =========================
+   联系方式排版优化
+========================= */
+
+.contact-info {
+    background: #FFF8F0;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.contact-info h3 {
+    color: var(--primary);
+    font-size: 25px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.contact-item {
+    padding: 18px 0;
+    border-bottom: 1px solid #E9DCD0;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.contact-item h4 {
+    color: var(--primary);
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.contact-item a,
+.contact-item span {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.contact-item a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+/* 营业时间左右对齐 */
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.closed {
+    color: var(--muted);
+}
+
+/* 手机端适配 */
+
+@media (max-width: 600px) {
+
+    .contact-info {
+        padding: 22px;
+    }
+
+    .contact-info h3 {
+        font-size: 21px;
+    }
+
+    .hours-row {
+        font-size: 16px;
+    }
+
+/* 联系方式与地图左右布局 */
+
+}
+#contact .contact-container {
+    display: grid;
+    grid-template-columns: 60fr 40fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+/* 右侧地图大小 */
+
+#contact .map-container {
+    width: 100%;
+    height: 320px;
+    min-height: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* 地图填满容器 */
+
+#contact .map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+/* 手机端自动改成上下布局 */
+
+@media (max-width: 768px) {
+
+    #contact .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    #contact .map-container {
+        height: 280px;
+    }
+
+}
+
+
